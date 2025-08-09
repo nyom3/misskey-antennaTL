@@ -46,6 +46,14 @@ Upon launching, you will first see a list of recent antenna notes. Click on a no
 
 ---
 
+## 開発者向け: 処理フロー可視化
+
+- フロー図（シーケンス/構成/ASCII）: `docs/flow.md`
+
+Mermaid対応エディタ/プレビューでシーケンス図・構成図を閲覧できます。対応外の場合はASCII版を参照してください。
+
+---
+
 ## Original Next.js README
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
