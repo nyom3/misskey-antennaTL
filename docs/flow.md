@@ -53,8 +53,8 @@ sequenceDiagram
 
 ```mermaid
 graph TD
-  UI[page.tsx / NoteCard] -->|SWR| API1[/api/mentionContext]
-  UI -->|SWR| API2[/api/contextTL]
+  UI[page.tsx / NoteCard] -->|SWR| API1[/api/mentionContext/]
+  UI -->|SWR| API2[/api/contextTL/]
   API1 --> Lib[lib/misskey.ts]
   API2 --> Lib
   Lib -->|antennas/notes| MSK[(Misskey API)]
@@ -81,4 +81,3 @@ graph TD
 - `src/app/api/mentionContext/route.ts`: アンテナ+会話取得API
 - `src/app/api/contextTL/route.ts`: 前後TL取得API
 - `src/lib/misskey.ts`: `fetchAntennaNotes` / `fetchConversation` / `getTimelineAround`
-
